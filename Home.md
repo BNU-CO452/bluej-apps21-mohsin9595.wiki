@@ -6,7 +6,7 @@
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 
 ## Course: {Student Course}
-A paragraph of your interests in computing and why you enrolled in your course
+Studying BSc (Hons) Games Development
 
 ## CO452 Lesson : {Fri 13:00 Derek}
 1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-mohsin9595/wiki/App21-01-Enrolments)   
