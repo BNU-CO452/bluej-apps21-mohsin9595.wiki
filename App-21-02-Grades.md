@@ -44,7 +44,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 ## Design
 *To be replaced by the student*
 
-![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
+![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-mohsin9595/blob/master/app212-grades/tests/Test-2.jpg)
 
 ## Testing Stage 1
 
@@ -80,7 +80,7 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em>To be added by the student</em>
 
-[Link to the Terminal Window Tests Stage 1]()     
+[https://github.com/BNU-CO452/bluej-apps21-mohsin9595/blob/master/app212-grades/tests/text.txt]()     
 [Link to the Terminal Window Tests Stage 2]()
 
 ## Real Marking System
