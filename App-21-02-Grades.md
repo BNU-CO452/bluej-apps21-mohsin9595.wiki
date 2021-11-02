@@ -91,8 +91,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Failed module doesn't update overall grade.
+2. App is not fully automated.
+3. Adding new students/grades is quite difficult.
+4. Switching modules is not possible after enrollment.
+5. App needs UI update.
