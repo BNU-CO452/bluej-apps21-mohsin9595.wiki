@@ -95,6 +95,6 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 1. Failed module doesn't update overall grade.
 2. App is not fully automated.
-3. Adding new students/grades is quite difficult.
+3. Adding new students/grades is bit tedious.
 4. Switching modules is not possible after enrollment.
-5. App needs UI update.
+5. App needs UI.
