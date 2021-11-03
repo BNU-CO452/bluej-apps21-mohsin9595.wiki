@@ -5,11 +5,11 @@
 
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 
-## Course: {Student Course}
+## Course: {BG1GDV1}
 Studying BSc (Hons) Games Development
 
-## CO452 Lesson : {Fri 13:00 Derek}
-1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-mohsin9595/wiki/App21-01-Enrolments)   
+## CO452 Lesson : {Fri 13:00 Mohsin}
+1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-mohsin9595/wiki/App-21-01-Enrolments)   
 2. [App21-02-Grades]()   
 3. [App21-03-Products]()
 4. [App21-04-Stock]()
