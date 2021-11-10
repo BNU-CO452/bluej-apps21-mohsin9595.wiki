@@ -76,8 +76,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. App is not fully automated
+2. needs UI improvements
+3. Adding new products is bit tedious.
+4. no add basket feature
+5. no price information
