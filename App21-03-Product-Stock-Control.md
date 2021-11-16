@@ -77,7 +77,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 <em>To be Added by the student</em>
 
 1. App is not fully automated
-2. needs UI improvements
+2. needs UI 
 3. Adding new products is bit tedious.
-4. no add basket feature
+4. Stock Renewal Update automation can be added / a Low Stock Feature Warning feature.
 5. no price information
