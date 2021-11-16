@@ -79,5 +79,5 @@ A list of 5 possible limitations of its functionality or improvements that could
 1. App is not fully automated
 2. needs UI 
 3. Adding new products is bit tedious.
-4. Stock Renewal Update automation can be added / a Low Stock Feature Warning feature.
-5. no price information
+4. A Low Stock Feature Warning feature can be added.
+5. Price information feature can be added.
